@@ -1,0 +1,55 @@
+# Short Name
+
+# Short Description
+
+# Offering Type
+
+# Introduction
+
+# Authors
+- Ishan Gulhane
+
+# Code
+- https://github.com/IBM/BlockchainEvents-CompositeJourney.git
+
+# Demo
+N/A
+
+# Video
+Coming Soon
+
+# Overview
+Coming Soon
+
+## Flow
+
+![Workflow](https://github.com/IBM/BlockchainEvents-CompositeJourney/blob/master/images/workflow.png)
+* Start the Hyperledger Fabric Network
+* Generate and Deploy the Business Network Archive
+* Start and connect the composer rest server to deployed business network
+* Start the Web Application
+
+# Included Components
+  * [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
+  * [Go](https://golang.org/)
+  * [Docker](https://www.docker.com/get-docker)
+  * [Docker Compose](https://docs.docker.com/compose/overview/)
+  * [Node.js & npm](https://developer.ibm.com/code/technologies/node-js/)
+
+# Technology
+
+* [Blockchain](https://developer.ibm.com/code/technologies/blockchain/)
+* [Hyperledger Fabric V1.0](https://www.hyperledger.org/projects/fabric?cm_mc_uid=56476701007714999647300&cm_mc_sid_50200000=1501558767)
+
+# Links
+
+* [Hyperledger Fabric](https://www.ibm.com/blogs/blockchain/category/blockchain-developers/hyperledger-fabric/)
+* [Accelerating time to value](https://www.ibm.com/blogs/insights-on-business/government/fabric-composer-accelerating-blockchain-time-value/)
+* [Create a To-do list using Hyperledger Fabric V1.0](https://developer.ibm.com/code/journey/create-a-to-do-list-app-using-blockchain/)
+* [Deploy an Asset Transfer App on Hyperledger Fabric V1.0](https://developer.ibm.com/code/journey/deploy-an-asset-transfer-app-using-blockchain/)
+* [Decentralized energy with Hyperledger Composer](https://developer.ibm.com/code/journey/decentralized-energy-hyperledger-composer/)
+* [Create your first Blockchain network using Hyperledger Composer](https://developer.ibm.com/code/journey/build-a-blockchain-network/)
+* [Integrate your Blockchain with anything using Hyperledger Composer and NodeRed](https://medium.com/@CazChurchUk/integrate-your-blockchain-with-anything-using-hyperledger-composer-and-nodered-4226676f7e54)
+
+## Blog post
+Coming Soon
