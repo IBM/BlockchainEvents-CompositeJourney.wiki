@@ -9,7 +9,7 @@ Emerging Tech - Blockchain
 
 # Introduction
 
-Congrats! You have made it to the third in a series of journeys that teach you how to get up and going creating a Blockchain application. Now that you know how to create the Fabric Network and execute a smart contract on it, you are ready to learn how to emit an event from Hyperledger Composer Network and subscribe it from an external application. Blockchain's trusted and immutable distributed ledger is the foundation for the innovative business solutions. Its value is realized with the secure, authenticated and verifiable business transactions. Sometimes external systems need to know when something happens to the shared ledger. Getting those notifications from blockchain network is the topic for this pattern.
+Congrats! You have made it to the third in a series of journeys that teach you how to get up and going creating a Blockchain application. Now that you know how to create the Fabric Network and execute a smart contract on it, you are ready to learn how to emit events from a blockchain network and subscribe it from the external applications. Blockchain's trusted and immutable distributed ledger is the foundation for innovative business solutions. The secure, authenticated and verifiable business transactions are the key aspects of blockchain network. Sometimes external systems need to know when something happens to the shared ledger. Getting those notifications from the blockchain network is the topic for this pattern.
 
 # Authors
 - Ishan Gulhane
@@ -25,11 +25,7 @@ Coming Soon
 
 # Overview
 
-Blockchain at the highest level is trusted distributed ledger which has a set of shared business processes. The core functionality of blockchain is to store data in encrypted form, with an audit trail, distributed across all peers in the network, with consensus among the peers in the network. 
-
-
-
-Let's get started with expanding our blockchain application to emit events and create dashboards for viewing them.
+Blockchain at the highest level is a trusted distributed ledger with a set of shared business processes. The core functionality of blockchain is to store data in encrypted form, with an audit trail, distributed across all peers in the network, with consensus among the peers in the network. In blockchain network, smart contracts describe the rules that govern a transaction. These are the self-executing contracts that help to trade valued assets in a transparent, conflict-free way while avoiding the services of a middleman. When contracts, execute within the blockchain network, it updates the ledger. Sometimes external systems or participants within the network need to know the result of execution of contracts to execute some action or get updated information about the ledger. This pattern shows how blockchain network emits event and how the external applications subscribe to them. So let's get started with expanding our blockchain application to emit events and create dashboards for viewing them.
 
 ## Flow
 
@@ -62,4 +58,3 @@ Let's get started with expanding our blockchain application to emit events and c
 * [Integrate your Blockchain with anything using Hyperledger Composer and NodeRed](https://medium.com/@CazChurchUk/integrate-your-blockchain-with-anything-using-hyperledger-composer-and-nodered-4226676f7e54)
 
 ## Blog post
-Coming Soon
