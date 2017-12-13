@@ -21,7 +21,7 @@ Congrats! You have made it to the third in a series of journeys that teach you h
 N/A
 
 # Video
-Coming Soon
+https://youtu.be/vcOF3o2nNrk
 
 # Overview
 
